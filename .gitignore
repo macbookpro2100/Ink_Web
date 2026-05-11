@@ -1,0 +1,12 @@
+art-design-pro/node_modules
+.DS_Store
+art-design-pro/dist
+art-design-pro/dist-ssr
+*.local
+.cursorrules
+.vscode
+# Auto-generated files
+art-design-pro/src/types/import/auto-imports.d.ts
+art-design-pro/src/types/import/components.d.ts
+art-design-pro/.auto-import.json
+.venv
